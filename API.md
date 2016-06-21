@@ -1037,7 +1037,7 @@ Each itinerary will contain the following
 
 ### Description
 
-Generate images of each itinerary map for the specified trip. It's currently customized for Denver Trip Planner.
+Generate images of each itinerary map for the specified trip
 
 ### URL
 
@@ -1072,7 +1072,7 @@ Error Message
 
 ### Description
 
-Checks to see if a rendered map image is available for the specified itineraries. It's currently customized for Denver Trip Planner.
+Checks to see if a rendered map image is available for the specified itineraries
 
 ### URL
 

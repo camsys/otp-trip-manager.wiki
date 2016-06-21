@@ -261,6 +261,8 @@ Retrieves a list of itineraries in presentation order.
 * walk_mph (optional) _float_ Traveler's walking speed in MPH (Used to calculate maximum distance when max_walk_seconds is specified.  Also sent to OpenTripPlanner to determine trip times. Default is 3MPH. For travelers with a walking speed set in their profiles, this parameter will overwrite that parameter for the given trip.
 * num_itineraries (optional) _integer_ The maximum number of itineraries to be returned from OTP.  The default is 3.
 * modes (optional) _array_ an array of strings for the modes that you want returned.  For example ['mode_transit', 'mode_taxi', 'mode_paratransit', 'mode_bicycle', 'mode_bicycle_transit']
+* min_transit_time (optional) _integer_ The minimum number of seconds a transfer between two transit legs can be
+* max_transfer_time (optional) _integer_ The maximum number of seconds a transfer between two transit legs can be before giving preference to non-transfers. Please note that this setting is NOT explicit, but rather a weighted preference for non transfers after the specified number of seconds.
   
 Modes Accepted
  

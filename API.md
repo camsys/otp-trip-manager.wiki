@@ -1102,3 +1102,33 @@ Checks to see if a rendered map image is available for the specified itineraries
 **Failure**
 
 Error Message
+
+## 26. Get Routes
+
+### Description
+
+Get a list of all the routes from OpenTripPlanner.  This call returns exactly what OTP returns when you call index/routes.
+
+### URL
+
+    GET /api/v1/places/routes
+
+### Request
+
+The request is empty
+**Example**
+
+[http://oneclick-rtd-dev.camsys-apps.com/api/v1/places/routes](http://oneclick-rtd-dev.camsys-apps.com/api/v1/places/routes)
+
+### Results
+
+The result is a routes object that contains an array of route data. 
+
+Each element in the array contains the following:
+
+* id _string_ Route id
+* shortName _string_ Route short name
+* longName _string_ Route long name
+* mode _string_ Mode of the route (e.g., BUS, SUBWAY, etc.)
+* color _string_ Hex representation of the route color
+* agencyName _string_ Name of the agency operating the route

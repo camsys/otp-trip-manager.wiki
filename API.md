@@ -1115,7 +1115,8 @@ Get a list of all the routes from OpenTripPlanner.  This call returns exactly wh
 
 ### Request
 
-The request is empty
+No parameters are passed with the request.
+
 **Example**
 
 [http://oneclick-rtd-dev.camsys-apps.com/api/v1/places/routes](http://oneclick-rtd-dev.camsys-apps.com/api/v1/places/routes)

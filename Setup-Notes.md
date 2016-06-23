@@ -1,0 +1,21 @@
+# Configuring Cron Jobs
+
+## Cron Job to Read in Landmarks and Stops
+
+rake oneclick:load_new_landmarks_and_stops
+
+This task should be set to run once per hour.  
+
+### Landmarks
+
+This task will look here, Oneclick::Application.config.landmarks_file, for a landmarks file.  
+
+The file should be a CSV.  A sample is pasted below:
+
+`Landmark_Id,Name,Location,City,Zip,X,Y,Public,Category,Synonym,CallnRide,PID,ParentName,Longitude,Latitude
+1,Main Street Library,100 Main Street,Denver,80219,3133667.28,1671292.47,YES,5,ABRAHAM LINCOLN HS,,0,,-105.0251258,39.67553687`
+
+
+
+
+

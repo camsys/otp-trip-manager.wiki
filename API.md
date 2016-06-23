@@ -249,6 +249,8 @@ Retrieves a list of itineraries in presentation order.
 * trip_purpose _string_
 * trip_token:_string_
 * optimize _string_ can be ‘TIME’, ‘TRANSFERS’, or ‘WALKING’, Set to ‘TIME’ time to minimize total trip time.  Set to ‘TRANSFERS’ to minimize transfers, or set to ‘WALKING’ to minimize time spent walking.  If not included, ‘TIME’ is assumed.
+* banned_routes _array_ Contains an array of JSON objects containing the route id and route short name for routes that are not allowed to be returned in the result, e.g., [{id: "1:8", short_name: "Route 8"}].  The id and short_name for each route are returned from the Get Routes call.  Note: banned_routes is not a preference, it is a constraint. 
+* preferred_routes _array_ Contains an array of JSON objects containing the route id and route short name for routes that are preferred, e.g., [{id: "1:8", short_name: "Route 8"}].  The id and short_name for each route are returned from the Get Routes call.  Note: preferred_routes is not a constraint.  Setting preferred_routes makes them more likely to appear in the result, but it is not mandatory.
 * itinerary_requests _array of trip requests_ 
 * segment_index _int_ (starting with 0)
 * start_location _Google Place_

@@ -249,8 +249,8 @@ Retrieves a list of itineraries in presentation order.
 * trip_purpose _string_
 * trip_token:_string_
 * optimize _string_ can be ‘TIME’, ‘TRANSFERS’, or ‘WALKING’, Set to ‘TIME’ time to minimize total trip time.  Set to ‘TRANSFERS’ to minimize transfers, or set to ‘WALKING’ to minimize time spent walking.  If not included, ‘TIME’ is assumed.
-* banned_routes _array_ Contains an array of JSON objects containing the route id and route short name for routes that are not allowed to be returned in the result, e.g., [{id: "1:8", short_name: "Route 8"}].  The id and short_name for each route are returned from the Get Routes call.  Note: banned_routes is not a preference, it is a constraint. 
-* preferred_routes _array_ Contains an array of JSON objects containing the route id and route short name for routes that are preferred, e.g., [{id: "1:8", short_name: "Route 8"}].  The id and short_name for each route are returned from the Get Routes call.  Note: preferred_routes is not a constraint.  Setting preferred_routes makes them more likely to appear in the result, but it is not mandatory.
+* banned_routes _array_ Contains an array of JSON objects containing the route id (optional: The route_id is used to find the feed id.  If no route_id is specified, the first feed_id is assumed) and route short name for routes that are not allowed to be returned in the result, e.g., [{id: "1:8", short_name: "8"}].  The id and short_name for each route are returned from the Get Routes call.  Note: banned_routes is not a preference, it is a constraint. 
+* preferred_routes _array_ Contains an array of JSON objects containing the route id (optional: The route_id is used to find the feed id.  If no route_id is specified, the first feed_id is assumed) and route short name for routes that are preferred, e.g., [{id: "1:8", short_name: "Route 8"}].  The id and short_name for each route are returned from the Get Routes call.  Note: preferred_routes is not a constraint.  Setting preferred_routes makes them more likely to appear in the result, but it is not mandatory.
 * itinerary_requests _array of trip requests_ 
 * segment_index _int_ (starting with 0)
 * start_location _Google Place_
@@ -282,8 +282,8 @@ Modes Accepted
       "trip_purpose": trip_purpose_code,
       "trip_token": unique_trip_token (optional),
       "optimize": optimization_code (optional),
-      "banned_routes": [{id: "1:8", short_name: "Route 8"}],
-      "preferred_routes": [{id: "1:10", short_name: "Route 10"}],
+      "banned_routes": [{id: "1:8", short_name: "8"},  {short_name: "11"} ],
+      "preferred_routes": [{id: "1:10", short_name: "10"}],
       "modes": ['mode_transit', 'mode_taxi', 'mode_paratransit', 'mode_bicycle', 'mode_bicycle_transit'],
       "itinerary_request": [
         {

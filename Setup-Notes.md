@@ -6,6 +6,8 @@ rake oneclick:load_new_landmarks_and_stops
 
 This task should be set to run once per hour.  Each hour the list of landmarks will be examined and the list of stops from OpenTripPlanner will be examined.  If either of those lists has been updated, the contents of those lists will replace the list of landmarks and stops within OTP Trip Manager.
 
+If a new landmarks or stop file is found, a success or error email will be sent to all emails listed in the comma seperated string Oneclick::Application.config.support_emails.  
+
 ### Landmarks
 
 This task will look here, Oneclick::Application.config.landmarks_file, for a landmarks file.  
@@ -24,6 +26,15 @@ Only the following columns are recorded:
 * 13 Longitude
 * 14 Latitude
 
+In addition to these attributes, OTP-TM will query the Google Places API and find the Google Place Id for each of these Landmarks.  
+
+### GTFS Stops
+
+Stops are pulled from the OpenTripPlanner instance.
+
+Oneclick::Application.config.open_trip_planner
+
+Each stop listed in OTP includes a Name and a Lat,Lng.  Each stop is reverse geocoded so that the address and Google Place ID is also be stored.
 
 
 

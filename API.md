@@ -282,6 +282,8 @@ Modes Accepted
       "trip_purpose": trip_purpose_code,
       "trip_token": unique_trip_token (optional),
       "optimize": optimization_code (optional),
+      "banned_routes": [{id: "1:8", short_name: "Route 8"}],
+      "preferred_routes": [{id: "1:10", short_name: "Route 10"}],
       "modes": ['mode_transit', 'mode_taxi', 'mode_paratransit', 'mode_bicycle', 'mode_bicycle_transit'],
       "itinerary_request": [
         {

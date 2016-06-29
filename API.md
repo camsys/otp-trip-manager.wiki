@@ -265,6 +265,7 @@ Retrieves a list of itineraries in presentation order.
 * modes (optional) _array_ an array of strings for the modes that you want returned.  For example ['mode_transit', 'mode_taxi', 'mode_paratransit', 'mode_bicycle', 'mode_bicycle_transit']
 * min_transit_time (optional) _integer_ The minimum number of seconds a transfer between two transit legs can be
 * max_transfer_time (optional) _integer_ The maximum number of seconds a transfer between two transit legs can be before giving preference to non-transfers. Please note that this setting is NOT explicit, but rather a weighted preference for non transfers after the specified number of seconds.
+* source_tag (optional) _string_ A string that can be used to tag a trip.  This is only used for reporting.  For instance, any trip planned from the customer-facing site can be tagged with 'internal', anything planned from the agent-facing site can be tagged with 'external'
   
 Modes Accepted
  

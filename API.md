@@ -286,6 +286,7 @@ Modes Accepted
       "banned_routes": [{id: "1:8", short_name: "8"},  {short_name: "11"} ],
       "preferred_routes": [{id: "1:10", short_name: "10"}],
       "modes": ['mode_transit', 'mode_taxi', 'mode_paratransit', 'mode_bicycle', 'mode_bicycle_transit'],
+      "source_tag": "external",
       "itinerary_request": [
         {
           "segment_index": 1,

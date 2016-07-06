@@ -1091,7 +1091,7 @@ Checks to see if a rendered map image is available for the specified itineraries
 
 **Example**
 
-{ "id": 100}
+    { "id": [100]}
 
 ### Results
 

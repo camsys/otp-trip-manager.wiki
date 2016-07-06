@@ -485,7 +485,7 @@ Error Message
 
 Send trip emails to the traveler.
 
-NOTE:  To print a trip with a map, a map image must be generated first.  To see if a map as been created for an image, check [25. Itinerary Map Image Status](#25-itinerary-map-image-status).  If a map has not been created, you can create one by [24. Create Map For Trip Itineraries](#24-create-map-for-trip-itineraries).  
+NOTE:  To email an itinerary with a map, a map image must be generated for that itinerary.  To see if a map as been created for an itinerary, check [25. Itinerary Map Image Status](#25-itinerary-map-image-status).  If a map has not been created, you can create one by [24. Create Map For Trip Itineraries](#24-create-map-for-trip-itineraries).  
 
 ### URL
 

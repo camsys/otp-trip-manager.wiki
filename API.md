@@ -307,10 +307,14 @@ Modes Accepted
 
 ### Results
 
+Note: This is not a complete list of returned attributes, only the most pertinent ones.
+
+* server_status _integer_ 200 if the itinerary contains a successful trip.  
+* server_message _string_ In the event that the server_status is not 200, an error message will be sent here.
 * trip_id _integer_
 * trip_token _string_ Optionally, if specified on the call to create the trip.
 * segment_index indicates which segment of the itinerary request the itinerary is related to.
-* legs _array_ the indidivual trip legs.  E.g., 1) walk to the bus, 2) take bus #12, 3) walk to destination.
+* legs _array_ the individual trip legs.  E.g., 1) walk to the bus, 2) take bus #12, 3) walk to destination.
 * pre-booking questions {code, options, question} For bookable itineraries, defines additional questions that need to be answered by the traveler.
 * trip_token _string_ (Optionally, one can be specified in the call)
 

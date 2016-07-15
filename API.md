@@ -1146,7 +1146,7 @@ Each element in the array contains the following:
 * color _string_ Hex representation of the route color
 * agencyName _string_ Name of the agency operating the route
 
-## 26. Synonyms
+## 27. Synonyms
 
 ### Description
 

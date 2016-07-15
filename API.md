@@ -1145,3 +1145,31 @@ Each element in the array contains the following:
 * mode _string_ Mode of the route (e.g., BUS, SUBWAY, etc.)
 * color _string_ Hex representation of the route color
 * agencyName _string_ Name of the agency operating the route
+
+## 26. Synonyms
+
+### Description
+
+Get a list of shorthands to use in the autocomplete.  For example use, 'contdiv' as a shorthand for "Continental Divide"
+
+### URL
+
+    GET /api/v1/places/synonyms
+
+### Request
+
+No parameters are passed with the request.
+
+**Example**
+
+[http://oneclick-rtd-dev.camsys-apps.com/api/v1/places/synonyms](http://oneclick-rtd-dev.camsys-apps.com/api/v1/places/synonyms)
+
+### Results
+
+The result is a json of shorthands and long names.
+
+** Example ** 
+
+    "FOOT":"FOOTHILLS","GARR":"GARRISON","GRWDPL":"GREENWOOD PLAZA BLVD","GRWDPLZ":"GREENWOOD PLAZA BLVD","HAMP":"HAMPDEN","HIMA":"HIMALAYA","HIRNCH":"HIGHLANDS RANCH","INDP":"INDEPENDENCE","INV":"INVERNESS","JOSE":"JOSEPHINE","KENC":"KEN CARYL","KY":"KENTUCKY","LA":"LOUISIANA","LAF":"LAFAYETTE","LAW":"LAWRENCE","LEON":"LEON A WURL","LTN":"LITTLETON","MISS":"MISSISSIPPI","MLK":"MARTIN LUTHER KING","NW":"NORTHWEST","ORC":"ORCHARD","PENN":"PENNSYLVANIA","PHEASRN":"PHEASANT RUN PKWY","PICA":"PICADILLY","PTMC":"POTOMAC","SANGRE":"SANGRE DE CRISTO","SBDR":"SOUTH BOULDER","SMHILL":"SMOKYHILL","STPL":"SAINT PAUL","TENN":"TENNESSEE","TM":"TABLE MESA","TWNTM":"TWENTYMILE","UNIV":"UNIVERSITY","VA":"VIRGINIA","VIAP":"VIAAPPIA","WADS":"WADSWORTH","WASH":"WASHINGTON","XAN":"XANADU","YF":"YOUNGFIELD","YOSE":"YOSEMITE"}
+
+

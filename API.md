@@ -322,11 +322,19 @@ Note: For realtime results delivered from OpenTripPlanner:
 
 If realtime data is available for a given leg, the starTime and endTime attributes will reflect the estimated time and NOT the scheduled time.  The estimated delay for the start of leg can be found by subtracting the departureDelay from the startTime.  The departureDelay is the number of seconds that the bus is late departing the origin of the leg.
 
-Note: Results from OTP are returned with two exceptions.
+Note: Results from OTP are returned with three exceptions.
 
 1) If the agencyId returned from OTP matches a fixed-route service_id in OTP-Trip-Manager, the service name for that leg will be replaced with the name of the service from OTP-Trip-Manager
 
 2) A specialService boolean field is added to each leg.  If the route_type for a leg is listed in the Oneclick::Application.config.gtfs_special_route_types array, then that boolean is set to true.  In all other cases, that boolean is set to false. 
+
+3) intermediate stops will contains realtime information in addition to scheduled time. Specifically the following 5 fields are returned.
+
+              "realtimeArrival" (int)
+              "realtimeDeparture" (int)
+              "arrivalDelay" (int)
+              "departureDelay" (int)
+              "realtime" (boolean)
 
 ## 6. Book Itineraries
 

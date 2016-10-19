@@ -1190,4 +1190,29 @@ The result is a json of shorthands and long names.
 
     {"contdiv": "Continental Divide", "FOOT":"FOOTHILLS","GARR":"GARRISON","GRWDPL":"GREENWOOD PLAZA BLVD","GRWDPLZ":"GREENWOOD PLAZA BLVD","HAMP":"HAMPDEN","HIMA":"HIMALAYA","HIRNCH":"HIGHLANDS RANCH","INDP":"INDEPENDENCE","INV":"INVERNESS","JOSE":"JOSEPHINE","KENC":"KEN CARYL","KY":"KENTUCKY","LA":"LOUISIANA","LAF":"LAFAYETTE","LAW":"LAWRENCE","LEON":"LEON A WURL","LTN":"LITTLETON","MISS":"MISSISSIPPI","MLK":"MARTIN LUTHER KING","NW":"NORTHWEST","ORC":"ORCHARD","PENN":"PENNSYLVANIA","PHEASRN":"PHEASANT RUN PKWY","PICA":"PICADILLY","PTMC":"POTOMAC","SANGRE":"SANGRE DE CRISTO","SBDR":"SOUTH BOULDER","SMHILL":"SMOKYHILL","STPL":"SAINT PAUL","TENN":"TENNESSEE","TM":"TABLE MESA","TWNTM":"TWENTYMILE","UNIV":"UNIVERSITY","VA":"VIRGINIA","VIAP":"VIAAPPIA","WADS":"WADSWORTH","WASH":"WASHINGTON","XAN":"XANADU","YF":"YOUNGFIELD","YOSE":"YOSEMITE"}
 
+## 28. Blacklisted Places
+
+### Description
+
+Get a list of Google Place ids that are never to be used in autocomplete.
+
+### URL
+
+    GET /api/v1/places/blacklist
+
+### Request
+
+No parameters are passed with the request.
+
+**Example**
+
+[http://oneclick-rtd-dev.camsys-apps.com/api/v1/places/blacklist](http://oneclick-rtd-dev.camsys-apps.com/api/v1/places/blacklist)
+
+### Results
+
+The result is a json of shorthands and long names.
+
+**Example** 
+
+    ["ChIJ_0T_mCp_bIcRapy1NbQ7WEk","ChIJ5cqyBe9nbIcRh31xfGKPJFA","ChIJh0QHfu9nbIcRRMQb_dt1PrU","ChIJtcqwu_FnbIcRFeGEU0z6Ub4"]
 

@@ -310,6 +310,10 @@ Modes Accepted
 Note: This is not a complete list of returned attributes, only the most pertinent ones.
 
 * server_status _integer_ 200 if the itinerary contains a successful trip.  
+* origin_in_callnride _boolean_ true if the origin of the trip is in a CallNRide area.
+* origin_callnride _string_ If the origin is in a CallNRide area, this is the name of the CallNRide
+* destination_in_callnride _boolean_ true if the destination of the trip is in a CallNRide area.
+* destination_callnride _string_ If the destination is in a CallNRide area, this is the name of the CallNRide
 * server_message _string_ In the event that the server_status is not 200, an error message will be sent here.
 * trip_id _integer_
 * trip_token _string_ Optionally, if specified on the call to create the trip.
